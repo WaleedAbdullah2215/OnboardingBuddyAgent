@@ -1,0 +1,24 @@
+{
+  "name": "SPM_BACKEND",
+  "version": "1.0.0",
+  "description": "Backend for Onboarding Buddy Agent - Progress Monitoring & Reporting",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "node src/test/testEndpoints.js"
+  },
+  "keywords": ["onboarding", "agent", "progress", "monitoring"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
